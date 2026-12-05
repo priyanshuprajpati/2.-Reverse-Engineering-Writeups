@@ -1,8 +1,6 @@
 
 <img width="959" height="539" alt="Screenshot 2026-12-05 230801" src="https://github.com/user-attachments/assets/164f1e49-6504-48b4-b5b8-eb037a3532ff" />
 
-
-
 # B64crk - Crackmes.one Writeup
 
 - **Challenge:**  https://crackmes.one/crackme/6b0173312c7537120cbe8c73
